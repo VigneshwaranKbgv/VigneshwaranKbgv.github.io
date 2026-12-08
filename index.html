@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Vigneshwaran K - Backend and AI integration engineer (Java Spring Boot, Python FastAPI)">
+    <title>Vigneshwaran K - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo"><a href="#home">Vigneshwaran K</a></div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="theme-toggle" aria-label="Toggle theme" class="theme-toggle"><i class="fas fa-moon"></i></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Hi, I'm <span class="highlight">Vigneshwaran K</span></h1>
+                <div class="typed-text" data-phrases='["Backend Engineer", "AI Integration Engineer", "Java & Python Developer", "Problem Solver"]'></div>
+                <p class="hero-description">I build reliable backend services and put AI to work inside them, with a human always in the loop.</p>
+            </div>
+            <div class="hero-buttons">
+                <a href="#projects" class="hero-btn primary"><span>View My Work</span><i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="hero-btn secondary"><span>Get In Touch</span><i class="fas fa-envelope"></i></a>
+            </div>
+            <div class="hero-social">
+                <a href="https://github.com/VigneshwaranKbgv" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/vigneshwarankbgv" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="section-header"><h2>About Me</h2><div class="section-line"></div></div>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="images/profile.jpeg" alt="Vigneshwaran K"
+                     onerror="this.src='https://ui-avatars.com/api/?name=Vigneshwaran+K&background=2563eb&color=fff&size=300'">
+            </div>
+            <div class="about-text">
+                <p>Backend engineer with 3.5+ years of experience building REST APIs and data-driven services in Java (Spring Boot) and Python (FastAPI). I have shipped payment integrations (UPI, wallets, cards), ML inference services and real-time positioning systems, and I am now focused on integrating AI into production backends: RAG, vector search, MCP servers and safe, human-approved automation.</p>
+                <div class="about-details">
+                    <div class="detail-item"><i class="fas fa-map-marker-alt"></i><span>India</span></div>
+                    <div class="detail-item"><i class="fas fa-graduation-cap"></i><span>B.E., College of Engineering, Guindy</span></div>
+                    <div class="detail-item"><i class="fas fa-briefcase"></i><span>3.5+ Years Experience</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="section-header"><h2>Skills &amp; Technologies</h2><div class="section-line"></div></div>
+        <div class="skills-content">
+            <div class="skill-category"><h3>Languages</h3><div class="project-tech"><span class="tech-tag">Java</span><span class="tech-tag">Python</span><span class="tech-tag">TypeScript</span><span class="tech-tag">SQL</span></div></div>
+            <div class="skill-category"><h3>Backend</h3><div class="project-tech"><span class="tech-tag">Spring Boot</span><span class="tech-tag">FastAPI</span><span class="tech-tag">REST APIs</span><span class="tech-tag">Kafka</span><span class="tech-tag">PostgreSQL</span></div></div>
+            <div class="skill-category"><h3>AI Integration</h3><div class="project-tech"><span class="tech-tag">RAG</span><span class="tech-tag">Embeddings</span><span class="tech-tag">MCP servers</span><span class="tech-tag">LLM APIs</span></div></div>
+            <div class="skill-category"><h3>Tools</h3><div class="project-tech"><span class="tech-tag">Docker</span><span class="tech-tag">GitHub Actions</span><span class="tech-tag">Git</span></div></div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="section-header"><h2>Featured Projects</h2><div class="section-line"></div></div>
+        <div class="projects-grid">
+            <div class="project-card"><div class="project-info">
+                <h3>Dispute Defender</h3>
+                <p>Evidence-first PayPal dispute defence for small sellers. AI scores the case and drafts a response; the seller reviews and approves everything.</p>
+                <div class="project-tech"><span class="tech-tag">TypeScript</span><span class="tech-tag">Express</span><span class="tech-tag">PayPal API</span><span class="tech-tag">LLM</span></div>
+                <div class="project-links">
+                    <a href="https://dispute-defender-mc23.onrender.com" target="_blank" rel="noopener" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    <a href="https://github.com/VigneshwaranKbgv/dispute-defender" target="_blank" rel="noopener" class="btn"><i class="fab fa-github"></i> Source Code</a>
+                </div></div></div>
+            <div class="project-card"><div class="project-info">
+                <h3>NexusOps</h3>
+                <p>Event-driven operations prototype: a deterministic Java ledger, Kafka, Python analytics and human-approved remedies.</p>
+                <div class="project-tech"><span class="tech-tag">Spring Boot</span><span class="tech-tag">FastAPI</span><span class="tech-tag">Kafka</span></div>
+                <div class="project-links">
+                    <a href="https://github.com/VigneshwaranKbgv/nexus-ops" target="_blank" rel="noopener" class="btn"><i class="fab fa-github"></i> Source Code</a>
+                </div></div></div>
+            <div class="project-card"><div class="project-info">
+                <h3>Encoding Exorcist</h3>
+                <p>Converts legacy Tamil (Bamini) and Hindi (Kruti Dev) font text to Unicode in the browser, with an MCP server.</p>
+                <div class="project-tech"><span class="tech-tag">TypeScript</span><span class="tech-tag">MCP</span><span class="tech-tag">Unicode</span></div>
+                <div class="project-links">
+                    <a href="https://github.com/VigneshwaranKbgv/encoding-exorcist" target="_blank" rel="noopener" class="btn"><i class="fab fa-github"></i> Source Code</a>
+                </div></div></div>
+            <div class="project-card"><div class="project-info">
+                <h3>Wicket Whisperer</h3>
+                <p>"Who gets this batter out?" A cricket matchup graph with 3D views, a CLI and an MCP server.</p>
+                <div class="project-tech"><span class="tech-tag">Graph DB</span><span class="tech-tag">Three.js</span><span class="tech-tag">MCP</span></div>
+                <div class="project-links">
+                    <a href="https://github.com/VigneshwaranKbgv/wicket-whisperer" target="_blank" rel="noopener" class="btn"><i class="fab fa-github"></i> Source Code</a>
+                </div></div></div>
+            <div class="project-card"><div class="project-info">
+                <h3>TN Property Risk Auditor</h3>
+                <p>Checks Tamil Nadu properties against CRZ, flood and water-body zones, with LLM-written risk reports.</p>
+                <div class="project-tech"><span class="tech-tag">FastAPI</span><span class="tech-tag">React</span><span class="tech-tag">GeoPandas</span></div>
+                <div class="project-links">
+                    <a href="https://tn-property-risk-auditor.vercel.app" target="_blank" rel="noopener" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    <a href="https://github.com/VigneshwaranKbgv/TN-Property-Risk-Auditor" target="_blank" rel="noopener" class="btn"><i class="fab fa-github"></i> Source Code</a>
+                </div></div></div>
+            <div class="project-card"><div class="project-info">
+                <h3>The Green Loop MCP</h3>
+                <p>An MCP server and simulation engine that helps cut retail food waste.</p>
+                <div class="project-tech"><span class="tech-tag">TypeScript</span><span class="tech-tag">Node.js</span><span class="tech-tag">Docker</span></div>
+                <div class="project-links">
+                    <a href="https://github.com/VigneshwaranKbgv/the-green-loop-mcp" target="_blank" rel="noopener" class="btn"><i class="fab fa-github"></i> Source Code</a>
+                </div></div></div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-header"><h2>Get In Touch</h2><div class="section-line"></div></div>
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item"><i class="fas fa-envelope"></i><div class="item-detail"><h3>Email</h3><a href="mailto:vigneshwarankbgv@gmail.com">vigneshwarankbgv@gmail.com</a></div></div>
+                <div class="contact-item"><i class="fab fa-linkedin"></i><div class="item-detail"><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/vigneshwarankbgv" target="_blank" rel="noopener">linkedin.com/in/vigneshwarankbgv</a></div></div>
+                <div class="contact-item"><i class="fab fa-github"></i><div class="item-detail"><h3>GitHub</h3><a href="https://github.com/VigneshwaranKbgv" target="_blank" rel="noopener">github.com/VigneshwaranKbgv</a></div></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-text"><p>&copy; <span id="year"></span> Vigneshwaran K. All rights reserved.</p></div>
+            <div class="footer-social">
+                <a href="https://github.com/VigneshwaranKbgv" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/vigneshwarankbgv" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="js/main.js"></script>
+</body>
+</html>
